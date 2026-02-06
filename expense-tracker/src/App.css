@@ -1,0 +1,232 @@
+/* ---------- CSS Reset (minimal) ---------- */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0f172a; /* slate-900 */
+  background: #f6f8fb; /* soft background */
+}
+
+/* ---------- App Layout ---------- */
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.content {
+  margin-top: 16px;
+}
+
+/* ---------- Header ---------- */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand h1 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+  font-weight: 800;
+  font-size: 18px;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb; /* gray-200 */
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(2, 6, 23, 0.06); /* slate shadow */
+}
+
+/* ---------- Nav Buttons ---------- */
+.nav {
+  display: flex;
+  gap: 8px;
+}
+.btn {
+  border: 1px solid transparent;
+  background: #f8fafc; /* slate-50 */
+  color: #0f172a;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 160ms ease;
+  font-weight: 600;
+}
+.btn:hover { transform: translateY(-1px); }
+
+.btn-primary {
+  background: #4f46e5; /* indigo-600 */
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+.btn-primary:hover {
+  background: #4338ca; /* indigo-700 */
+}
+
+.btn-ghost {
+  background: #ffffff;
+  color: #334155; /* slate-600 */
+  border: 1px solid #e2e8f0;
+}
+.btn-ghost:hover {
+  background: #f1f5f9; /* slate-100 */
+}
+
+/* ---------- Alerts ---------- */
+.alert {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.alert-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  color: #64748b; /* slate-500 */
+  font-size: 13px;
+}
+
+/* ---------- Utilities for tables/forms inside cards ----------
+   (Your component files will benefit automatically) */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th, .table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: top;
+}
+.table th {
+  text-align: left;
+  color: #334155; /* slate-600 */
+  font-weight: 700;
+  background: #f8fafc;
+}
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+}
+.form .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.form label {
+  font-weight: 600;
+  color: #334155;
+  display: block;
+  margin-bottom: 6px;
+}
+.form input, .form select, .form textarea {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #ffffff;
+  color: #0f172a;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+.form input:focus, .form select:focus, .form textarea:focus {
+  border-color: #4338ca;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+.form .actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+----ExpenseList---------
+/* ---------- List Header ---------- */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+/* ---------- Empty & Loading ---------- */
+.empty-text {
+  opacity: 0.7;
+  margin-top: 14px;
+  font-size: 15px;
+}
+
+/* ---------- Table Wrapper ---------- */
+.table-wrapper {
+  margin-top: 14px;
+  overflow-x: auto;
+}
+
+/* ---------- Tiny buttons ---------- */
+.btn-small {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+/* ---------- Danger/Delete Button ---------- */
+.btn-danger {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+.btn-danger:hover {
+  background: #fecaca;
+}
+
+/* Disabled button */
+.btn-disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ---------- Total Count ---------- */
+.total-count {
+  margin-top: 10px;
+  opacity: 0.7;
+  font-size: 14px;
+}
