@@ -1,8 +1,50 @@
-# React + Vite
+# 💳 Expense Tracker — Frontend (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 **Live Demo:** d7y9obv9olcor.cloudfront.net
 
-Currently, two official plugins are available:
+Frontend for the **Personal Expense Tracker**. It connects to an AWS serverless backend (API Gateway + Lambda + DynamoDB) to perform full CRUD on expenses.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
+- React (Vite)
+- JavaScript (ES6+)
+- Fetch/Axios for API calls
+- CSS (or your chosen styling method)
+
+## ▶️ Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+
+#Build & Preview
+npm run build
+npm run preview
+
+#Configure Backend API
+Create or edit src/config.js and set your API base URL:
+export const API_BASE_URL = "https://<api-id>.execute-api.<region>.amazonaws.com/dev";
+
+#Endpoints (used by the frontend)
+GET /expenses
+POST /expenses
+PUT /expenses/{expenseId}
+DELETE /expenses/{expenseId}
+
+#Project Structure (example)
+expense-tracker-frontend/
+├─ src/
+│  ├─ components/
+│  │  ├─ ExpenseForm.jsx
+│  │  ├─ ExpenseList.jsx
+│  ├─ services/
+│  │  └─ api.js
+│  ├─ config.js
+│  ├─ App.jsx
+│  └─ main.jsx
+├─ public/
+├─ package.json
+├─ .gitignore
+└─ README.md
